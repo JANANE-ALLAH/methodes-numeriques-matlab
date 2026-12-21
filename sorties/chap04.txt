@@ -1,0 +1,39 @@
+racine de x^3-2x-5 : 2.094551481542
+bissection : 38 iterations pour |e|<1e-12 ; prevision log2(1/1e-12)=39.9
+point fixe : g'(x*)=0.1520, e_k+1/e_k = 0.1520 ; iterations pour 1e-12 : 14
+Newton : erreurs 9.46e-02 5.45e-03 1.66e-05 1.56e-10 0.00e+00 
+Newton : e_k+1/e_k^2 = 0.5630 (f''/2f' = 0.5630)
+secante : erreurs 9.46e-02 9.05e-01 3.57e-02 1.33e-02 2.73e-04 2.05e-06 3.15e-10 4.44e-16 
+secante : e(k+1)/(e(k)e(k-1)) = 0.5629 (f''/2f'=0.5630) ; ordre theorique (1+sqrt5)/2=1.6180
+arctan Newton depuis 1.5 : 1.5 -1.69 2.32 -5.11 32.3 -1.58e+03 3.89e+06 
+seuil de divergence arctan : x0 = 1.391745
+Newton amorti depuis 1.5 : |x|=0.0e+00 en 4 iterations
+pompage : depart (5,25)
+ k=1 q=(16.785714, 13.214286) ||F||=8.334e+02
+ k=2 q=(19.777473, 10.222527) ||F||=5.370e+01
+ k=3 q=(19.998776, 10.001224) ||F||=2.939e-01
+ k=4 q=(20.000000, 10.000000) ||F||=8.993e-06
+ k=5 q=(20.000000, 10.000000) ||F||=0.000e+00
+ k=6 q=(20.000000, 10.000000) ||F||=0.000e+00
+depart (15,15) : (20.000000, 10.000000) en 4 it
+depart (40,-10) : (491560.000271, -491530.000271) en 40 it
+depart (0,-10) : (20.000000, 10.000000) en 7 it
+depart (5,-3) : (60.000000, -30.000000) en 6 it
+gradient (cond=100) : 138148 iterations ; Newton : 1 iteration
+Ex1 Newton sqrt(7) depuis 3 : 2.6666666667 2.6458333333 
+Ex2 racine de cos x = x par point fixe : 0.7390851339 ; g'=-0.6736
+Ex3 cercle/hyperbole depuis (2,0.5) : (1.931852, 0.517638)
+--- complements ch04 ---
+bissection : k, milieu, f(milieu)
+  1  2.500000  +5.6250
+  2  2.250000  +1.8906
+  3  2.125000  +0.3457
+  4  2.062500  -0.3513
+  5  2.093750  -0.0089
+  6  2.109375  +0.1668
+jacobienne par differences finies h=1e-01 : 12 iterations, ||F|| final 8.53e-12, q = (20.00000000, 10.00000000)
+jacobienne par differences finies h=1e-04 : 6 iterations, ||F|| final 0.00e+00, q = (20.00000000, 10.00000000)
+jacobienne par differences finies h=1e-08 : 5 iterations, ||F|| final 0.00e+00, q = (20.00000000, 10.00000000)
+jacobienne par differences finies h=1e-12 : 6 iterations, ||F|| final 3.41e-13, q = (20.00000000, 10.00000000)
+jacobienne par differences finies h=1e-15 : 12 iterations, ||F|| final 7.26e-11, q = (20.00000000, 10.00000000)
+jacobienne analytique : 5 iterations

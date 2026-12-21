@@ -1,0 +1,29 @@
+ailette eps=0.0 : 1 iterations Newton ; T(L)=363.81 K ; q0=10.4814 W ; historique 5.6e+00 4.2e-13 
+ailette eps=0.7 : 4 iterations Newton ; T(L)=344.67 K ; q0=13.1984 W ; historique 1.0e+01 1.7e+00 8.1e-02 1.8e-04 9.1e-10 
+ailette : le rayonnement augmente le flux de 25.9 % et refroidit l extremite de 19.1 K
+  rayonnement lineaire fige a 350 K : h_r=6.81 W/m2K, q0=12.3119 W (erreur -6.7 %)
+  rayonnement lineaire fige a 450 K : h_r=14.47 W/m2K, q0=14.0552 W (erreur +6.5 %)
+  rayonnement lineaire fige a 550 K : h_r=26.42 W/m2K, q0=16.3797 W (erreur +24.1 %)
+mur beta=0.0e+00 : 7 iterations ; T face froide 353.83 K ; perte 1119.26 W/m2
+mur beta=4.0e-04 : 7 iterations ; T face froide 362.17 K ; perte 1297.58 W/m2
+mur beta=8.0e-04 : 7 iterations ; T face froide 370.26 K ; perte 1475.66 W/m2
+mur beta=1.6e-03 : 7 iterations ; T face froide 385.67 K ; perte 1830.68 W/m2
+mur : perte relative a beta=0 : +0.0 % +15.9 % +31.8 % +63.6 %  ; hausse T face froide : 0.0 8.3 16.4 31.8  K
+Kirchhoff : plus grande derivee seconde de Phi sur le mur : 1.14e-13 (Phi ~ 317)
+plaque n= 10 : centre 8.4296 K (4 it)
+plaque n= 20 : centre 8.4775 K (4 it)
+plaque n= 40 : centre 8.4895 K (4 it)
+plaque n= 80 : centre 8.4926 K (4 it)
+plaque n=160 : centre 8.4933 K (4 it)
+alpha=0.00 : pic 7.546 K, chaleur evacuee 75.71 W, 3 iterations
+alpha=0.01 : pic 7.992 K, chaleur evacuee 78.50 W, 2 iterations
+alpha=0.02 : pic 8.490 K, chaleur evacuee 81.58 W, 2 iterations
+alpha=0.04 : pic 9.677 K, chaleur evacuee 88.86 W, 3 iterations
+alpha=0.05 : pic 10.393 K, chaleur evacuee 93.21 W, 2 iterations
+alpha=0.10 : pic 16.160 K, chaleur evacuee 127.60 W, 3 iterations
+alpha=0.15 : pic 32.980 K, chaleur evacuee 225.71 W, 3 iterations
+alpha=0.20 : pic 180.917 K, chaleur evacuee 1082.16 W, 4 iterations
+alpha=0.30 : pic 34531.807 K, chaleur evacuee 208329.79 W, 4 iterations
+bord haut isole (condition naturelle) : pic 13.059 K (4 it) contre 8.490 K
+Ex1 ailette tout convection : m = 17.8885 1/m, mL = 2.1466 ; q0 = 10.4925 W
+Ex2 mur a conductivite constante : q = k (T1-T2)/e ; Phi lineaire ; k moyenne pour beta=1.6e-3 entre 1100 et 385.7 K : 0.5126 W/mK

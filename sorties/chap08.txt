@@ -1,0 +1,20 @@
+FTCS r=0.45 : dt=0.00113, max|u| a t=0.3 : 5.105e-02 (solution exacte 5.177e-02)
+FTCS r=0.50 : dt=0.00125, max|u| a t=0.3 : 5.114e-02 (solution exacte 5.177e-02)
+FTCS r=0.55 : dt=0.00138, max|u| a t=0.3 : 9.202e+09 (solution exacte 5.177e-02)
+G_FTCS(kh=pi, r=0.25) = 0.000
+G_FTCS(kh=pi, r=0.50) = -1.000
+G_FTCS(kh=pi, r=0.60) = -1.400
+G_CN(kh=pi, r=10) = -0.9048 ; G_BTCS(kh=pi,r=10) = 0.0244
+explicite       erreurs 3.42e+00 2.83e+02 2.28e-03 1.14e-03  ordres -6.37 16.92 1.00 
+implicite       erreurs 8.87e-03 4.48e-03 2.25e-03 1.13e-03  ordres 0.99 0.99 1.00 
+Crank-Nicolson  erreurs 7.44e-05 1.86e-05 4.65e-06 1.16e-06  ordres 2.00 2.00 2.00 
+(r pour dt=T/20 : 2.00 ; T/160 : 0.250)
+erreur totale CN (vs EDP) : 7.553e-04 ; erreur spatiale pure 7.565e-04
+ondes nu=1.00 : 400 pas, erreur max au retour 1.776e-15, max|u| 1.000e+00
+ondes nu=0.90 : 444 pas, erreur max au retour 1.256e-03, max|u| 9.997e-01
+ondes nu=1.05 : 381 pas, erreur max au retour 7.728e+86, max|u| 7.728e+86
+advection CFL=0.5, une periode : amont max=0.986 min=0.000 ; Lax-Wendroff max=1.232 min=-0.232 ; FTCS apres 60 pas max|u|=8.729e+01
+diffusion numerique amont D = a h (1-nu)/2 = 0.00125 ; largeur de front ~ sqrt(2 D t) = 0.050
+Ex1 FTCS r=1/4 : [0 0.25 0.5 0.25 0]
+Ex3 CFL air : dt <= h/c = 2.941e-05 s pour h = 1 cm
+Ex2 Pe cellule=5.0

@@ -1,0 +1,20 @@
+exact : q=216.2162 W/m2, T interface=35.1351
+N= 10 (interface sur une face) : FV q=216.2162 (err 3.94e-16) | DF q=211.5385 (err 2.16e-02)
+N= 11 (interface sur une maille) : FV q=231.5789 (err 7.11e-02) | DF q=226.6979 (err 4.85e-02)
+N= 20 (interface sur une face) : FV q=216.2162 (err 2.23e-15) | DF q=213.8518 (err 1.09e-02)
+N= 21 (interface sur une maille) : FV q=224.0000 (err 3.60e-02) | DF q=221.5827 (err 2.48e-02)
+N= 40 (interface sur une face) : FV q=216.2162 (err 2.23e-15) | DF q=215.0275 (err 5.50e-03)
+N= 41 (interface sur une maille) : FV q=220.1342 (err 1.81e-02) | DF q=218.9320 (err 1.26e-02)
+N= 80 (interface sur une face) : FV q=216.2162 (err 1.28e-14) | DF q=215.6202 (err 2.76e-03)
+N= 81 (interface sur une maille) : FV q=218.1818 (err 9.09e-03) | DF q=217.5824 (err 6.32e-03)
+moyennes pour k=1 et 10 : harmonique 1.8182, arithmetique 5.5000
+N= 20 Pe_h= 5.00 : erreur max C 1.582e+00 U 2.036e-01 H 2.036e-01 ; min(c) C 3.571e-01 U 7.143e-01 ; max(c) C 2.500
+N= 50 Pe_h= 2.00 : erreur max C 3.679e-01 U 1.321e-01 H 3.679e-01 ; min(c) C 1.000e+00 U 5.000e-01 ; max(c) C 1.000
+N=100 Pe_h= 1.00 : erreur max C 1.065e-01 U 1.102e-01 H 1.065e-01 ; min(c) C 5.000e-01 U 3.333e-01 ; max(c) C 1.000
+N=200 Pe_h= 0.50 : erreur max C 2.880e-02 U 6.905e-02 H 2.880e-02 ; min(c) C 2.500e-01 U 2.000e-01 ; max(c) C 1.000
+2D erreurs 1.246e-02 3.188e-03 8.016e-04 2.007e-04 5.019e-05  ordres 1.966 1.992 1.998 1.999 
+2D defaut de bilan global (relatif) 4.4e-16 4.4e-16 4.9e-15 3.3e-14 1.1e-13 
+integrale exacte de la source = 8.000000 ; somme des mailles m=8 : 8.000000
+  somme des sources (m=8) = 8.103606 ; (m=64) = 8.001607
+Ex1 R=0.3700 m2K/W ; q=216.2162 W/m2
+Ex2 Pe_h(u=2,h=0.01,D=0.001)=20.0 ; Ex3 hybride : central tant que Pe_h<=2 -> h<=0.0200 pour u=1, D=0.01

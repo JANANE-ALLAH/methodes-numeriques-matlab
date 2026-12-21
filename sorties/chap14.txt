@@ -1,0 +1,8 @@
+ordre observe p = 1.856 ; extrapolation de Richardson = 171.3581 (exacte 171.3482 ; erreur 9.90e-03 contre 8.60e-02 sur la grille fine)
+GCI (grille fine) = 0.0700 % ; erreur vraie relative = 0.0502 %
+extrapolation avec p=2 impose : 171.3459 (erreur 2.29e-03)
+test de piece sur maillage deforme : erreur max = 2.66e-15
+ordre observe schema correct : 2.00 2.00 2.00  ; schema fautif : 0.99 1.00 1.00 
+somme des reactions = 1.56e-10 W/m (somme des |R| = 1.11e+05)
+Ex1 ordre : 2.000 ; extrapolation 1.00000
+Ex2 GCI : 1.25*|(f3-f2)/f3|/(2^p-1) avec p=2 : 1.5432 %

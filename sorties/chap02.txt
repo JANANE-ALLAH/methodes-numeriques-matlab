@@ -1,0 +1,38 @@
+reseau : v = (2.000000, 3.000000, 2.000000) ; residu 1.78e-15 ; det C = 50.0000
+sans pivot x = (0.0000, 1.0000) ; avec pivot x = (1.0000, 1.0000) ; exact (1,1) a 1e-20 pres
+n= 50 flops=8.9475e+04  2n^3/3=8.3333e+04  rapport 1.0737
+n=100 flops=6.9145e+05  2n^3/3=6.6667e+05  rapport 1.0372
+n=200 flops=5.4329e+06  2n^3/3=5.3333e+06  rapport 1.0187
+LU : ||PC-LU|| = 4.44e-16 ; L(2,1)=-0.6000 L(3,2)=-0.4545
+Cholesky : ||C-R'R|| = 8.88e-16 ; diag R = (2.2361 1.4832 2.1320)
+Thomas n=10000 : ecart avec backslash creux 0.00e+00 ; 8n=80000 operations contre 2n^3/3=6.67e+11
+paroi n=4 : T = [80 60 40 20]
+m=30 n=900 nnz(A)=4380 bande=30
+Cholesky ordre naturel : nnz(L)=27029 ; RCM : 19315 ; AMD : 10231 ; dense n(n+1)/2=405450
+stockage dense n=900 : 6.5 Mo ; creux : 0.05 Mo
+m=100 n=10000 : dense 0.80 Go ; creux 0.60 Mo
+m=200 n=40000 : dense 12.80 Go ; creux 2.39 Mo
+Ex1 LU sans pivot : L=[1 0 0;2 1 0;4 3 1] U=[2 1 1;0 1 1;0 0 2] det=4
+Ex2 det = 50.0000 ; cond_inf(C)=7.2000
+Ex3 x pour reseau avec F=[0;0;1] : [0.06 0.1 0.22]
+--- complements ch02 ---
+matrice augmentee
+     5    -3     0     1
+    -3     4    -1     4
+     0    -1     5     7
+
+multiplicateur m21 = -0.6000 ; apres L2 <- L2 - m21 L1
+    5.0000   -3.0000         0    1.0000
+         0    2.2000   -1.0000    4.6000
+         0   -1.0000    5.0000    7.0000
+
+multiplicateur m32 = -0.454545 ; apres L3 <- L3 - m32 L2
+    5.0000   -3.0000         0    1.0000
+         0    2.2000   -1.0000    4.6000
+         0         0    4.5455    9.0909
+
+remontee : x3 = 2.0000, x2 = 3.0000, x1 = 2.0000
+Hilbert n= 6 : cond = 1.50e+07 ; residu relatif 3.17e-17 ; erreur relative 3.39e-10
+Hilbert n= 8 : cond = 1.53e+10 ; residu relatif 2.35e-16 ; erreur relative 1.92e-07
+Hilbert n=10 : cond = 1.60e+13 ; residu relatif 1.81e-16 ; erreur relative 2.65e-04
+Hilbert n=12 : cond = 1.62e+16 ; residu relatif 6.73e-17 ; erreur relative 3.07e-01

@@ -1,0 +1,20 @@
+manufacturee L2         8.522e-02 2.256e-02 5.727e-03 1.437e-03 3.597e-04  ordres 1.92 1.98 1.99 2.00 
+manufacturee H1         8.392e-01 4.319e-01 2.175e-01 1.090e-01 5.451e-02  ordres 0.96 0.99 1.00 1.00 
+manufacturee nodale max 5.181e-02 1.288e-02 3.214e-03 8.033e-04 2.008e-04  ordres 2.01 2.00 2.00 2.00 
+maillage 16x16 : 289 noeuds, 512 triangles ; nnz(K)=1377
+plaque : T(a/2,a/4) exacte (serie) = 171.348181 ; centre exact par symetrie 90
+plaque : T(a/2,a/4) EF 167.50000 170.10226 171.01106 171.26219 171.32657  ; erreur 3.85e+00 1.25e+00 3.37e-01 8.60e-02 2.16e-02  ; ordres 1.63 1.89 1.97 1.99 
+plaque : T(a/2,a/4) DF 167.50000 170.10226 171.01106 171.26219 171.32657  ; ecart max EF-DF 2.8e-14 1.7e-13 1.1e-12 2.8e-12 4.6e-12  ; centre EF 90.00000 90.00000 90.00000 90.00000 90.00000 
+plaque : flux face basse (reaction) selon N : -32962.5 -44129.7 -55267.9 -66392.7 -77514.0  W/m
+flux total evacue par la face basse (reaction) : 66392.75 W/m ; bilan de tous les bords : 2.46e-10
+console : Euler-Bernoulli 4.00000 ; reference Q4 200x20 (8442 ddl) 4.01871
+maillage 10x1 : CST 0.92471 (0.230) | Q4 2.71556 (0.676)   [rapport a la reference]
+maillage 20x2 : CST 2.16625 (0.539) | Q4 3.58110 (0.891)   [rapport a la reference]
+maillage 40x4 : CST 3.30733 (0.823) | Q4 3.90089 (0.971)   [rapport a la reference]
+maillage 80x8 : CST 3.81545 (0.949) | Q4 3.99179 (0.993)   [rapport a la reference]
+Ex1 K d'un carre coupe en 2 triangles (k=1) :
+[1 -0.5 -0.5 0;-0.5 1 0 -0.5;-0.5 0 1 -0.5;0 -0.5 -0.5 1]
+Ex2 aire triangle (0,0),(2,0),(0,1) : 1.00 ; gradients b=[[-1 1 0]]
+--- complements ch11 ---
+gradient : erreur max par element (centroide) 4.151e-01 2.078e-01 1.033e-01 5.149e-02  ordres 1.00 1.01 1.00 
+gradient : erreur max apres lissage nodal (noeuds interieurs) 1.799e-01 4.904e-02 1.261e-02 3.186e-03  ordres 1.88 1.96 1.98 

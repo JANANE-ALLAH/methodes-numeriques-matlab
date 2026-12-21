@@ -1,0 +1,7 @@
+Ex1 u_xx + 4 u_yy = 0 : b^2-4ac = -16 (elliptique) ; u_t = u_xx : parabolique ; u_tt = 4 u_xx : hyperbolique (c=2)
+Ex2 u_xx - 2 u_xy + u_yy = 0 : b^2-4ac = 0 (parabolique)
+Ex3 sin(x) u_xx + 2 u_xy + u_yy... discriminant 4-4 sin(x) = 4.0 en x = 0 (hyperbolique si >0)
+mini DF  noeuds [0.25 0.5 0.75] : u = [0.09375 0.125 0.09375] ; exact [0.09375 0.125 0.09375]
+mini EF  noeuds [0.25 0.5 0.75] : u = [0.09375 0.125 0.09375]
+mini VF  centres [0.125 0.375 0.625 0.875] : u = [0.0625 0.125 0.125 0.0625] ; exact [0.0546875 0.117188 0.117188 0.0546875] ; erreurs [0.00781 0.00781 0.00781 0.00781]
+mini VF  matrice (x h) : diag = [3 2 2 3]

@@ -1,0 +1,19 @@
+n=50 rho_J=0.998103 (cos pi/(n+1)=0.998103) rho_GS=0.996210 (rho_J^2=0.996210) w_opt=1.8840
+rho_SOR(w_opt)=0.884018 (w_opt-1=0.884018)
+iterations (n=50, tol=1e-8) : Jacobi 9653, Gauss-Seidel 4828, SOR 189, CG 25
+previsions : Jacobi ln(tol)/ln(rho)=9703 ; GS 4851 ; SOR 149
+arret sur l ecart relatif 1e-6 : 3977 iterations, erreur reelle 5.256e-04, 1/(1-rho)=527
+Poisson 2D m=30 (N=900) : Jacobi 3547, GS 1775, SOR(1.8163) 117, CG 55, PCG-IC(0) 28 iterations ; rho_J=0.99487
+cond(A)=388.8 ; sqrt(cond)=19.7
+m=10 N= 100 : J   443 GS   223 SOR   41 CG  15 PCG  12
+m=20 N= 400 : J  1626 GS   814 SOR   79 CG  36 PCG  20
+m=40 N=1600 : J  6206 GS  3104 SOR  155 CG  74 PCG  35
+Ex1 Jacobi k=1 : [0.5 1 2.5]
+Ex1 Jacobi k=2 : [0.75 1.75 2.75]
+Ex1 GS k=1 : [0.5 1.125 2.78125]
+Ex1 GS k=2 : [0.78125 1.89062 2.97266]
+Ex1 solution exacte [1 2 3] ; rho_J=0.3536
+Ex2 Jacobi sur [1 2;3 1] : rho=2.4495 ; apres permutation des lignes rho=0.4082
+Ex3 w_opt n=100 : 1.9397 ; iterations SOR approx 296
+--- complements ch03 ---
+laplacien 2D 100x100 (n=10000, nnz(A)=49600) : sans precond. 187 it ; diagonal 187 it ; IC(0) 79 it (nnz 29800) ; IC seuil 1e-3 19 it (nnz 123438)

@@ -1,0 +1,19 @@
+DF 5 points erreurs 1.295e-02 3.219e-03 8.036e-04 2.008e-04  ordres 2.01 2.00 2.00 
+EF P1       erreurs 1.288e-02 3.214e-03 8.033e-04 2.008e-04  ordres 2.00 2.00 2.00 
+VF centres  erreurs 1.246e-02 3.188e-03 8.016e-04 2.007e-04  ordres 1.97 1.99 2.00 
+N=32 : nnz DF 4681, EF 5313, VF 4992 ; inconnues DF 961, EF 1089 (dont 128 imposees), VF 1024
+plaque N=16 : max |moyenne des 4 volumes - DF| = 1.99e-13 (sur 210 noeuds)
+mode  1 : exact 3.1416 ; consistante 3.1448 (+0.10 %) ; concentree 3.1384 (-0.10 %) ; moyenne 3.1416 (-0.000 %)
+mode  5 : exact 15.7080 ; consistante 16.1142 (+2.59 %) ; concentree 15.3073 (-2.55 %) ; moyenne 15.6952 (-0.081 %)
+mode 10 : exact 31.4159 ; consistante 34.6410 (+10.27 %) ; concentree 28.2843 (-9.97 %) ; moyenne 30.9839 (-1.375 %)
+mode 19 : exact 59.6903 ; consistante 68.6472 (+15.01 %) ; concentree 39.8767 (-33.19 %) ; moyenne 48.7638 (-18.305 %)
+formules : consistante n=1 : 3.14482 ; concentree n=1 : 3.13836
+omega_max : consistante 68.6472 (sqrt(12)/h=69.2820) ; concentree 39.8767 (2/h=40.0000)
+pas critique 2/omega_max : consistante 0.02913 (h/sqrt3=0.02887) ; concentree 0.05015 (h=0.05000)
+chaleur : dt critique consistante 4.2441e-04 (h^2/6=4.1667e-04) ; concentree 1.2577e-03 (h^2/2=1.2500e-03)
+chaleur, dt = 0.4 h^2 apres t=0.2 : concentree max|u| = 0.1381 (exact 0.1389) ; consistante max|u| = 9.236e+104
+Newmark dt=0.100 : omega simule 3.11928 ; theorie 3.11928 ; omega_h = 3.14482 ; exact pi = 3.14159 ; periode +0.715 % (EF seul -0.103 %)
+Newmark dt=0.050 : omega simule 3.13837 ; theorie 3.13837 ; omega_h = 3.14482 ; exact pi = 3.14159 ; periode +0.103 % (EF seul -0.103 %)
+Newmark dt=0.025 : omega simule 3.14321 ; theorie 3.14321 ; omega_h = 3.14482 ; exact pi = 3.14159 ; periode -0.051 % (EF seul -0.103 %)
+Newmark stable meme pour dt = 5 h : max|u| = 0.9895 (borne 1)
+Ex1 un element, fixe-libre, EA=rho A=L=1 : omega^2 consistante = 3.0000 -> 1.7321 (exact pi/2 = 1.5708) ; concentree = 2.0000 -> 1.4142

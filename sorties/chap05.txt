@@ -1,0 +1,23 @@
+Euler explicite  erreurs 1.99e-01 8.59e-02 4.01e-02 1.94e-02 9.52e-03  ordres 1.21 1.10 1.05 1.02 
+Euler implicite  erreurs 1.17e-01 6.60e-02 3.51e-02 1.81e-02 9.22e-03  ordres 0.83 0.91 0.95 0.98 
+Heun (RK2)       erreurs 3.79e-03 9.84e-04 2.51e-04 6.33e-05 1.59e-05  ordres 1.95 1.97 1.99 1.99 
+RK4              erreurs 2.32e-06 1.50e-07 9.49e-09 5.97e-10 3.74e-11  ordres 3.95 3.98 3.99 4.00 
+limite reelle RK4 : -2.7853
+raide h=0.0025 (lambda h=2.50) : Euler expl. max|y|=2.732e+70 ; RK4 max|y|=9.986e-01 ; Euler impl. erreur finale 6.784e-07 (|y|<=1)
+raide h=0.0030 (lambda h=3.00) : Euler expl. max|y|=1.750e+100 ; RK4 max|y|=1.134e+46 ; Euler impl. erreur finale 8.155e-07 (|y|<=1)
+raide h=0.0500 (lambda h=50.00) : Euler expl. max|y|=6.367e+33 ; RK4 max|y|=4.291e+107 ; Euler impl. erreur finale 1.390e-05 (|y|<=1)
+paroi : T(600 s)=870.183 K ; T(3600 s)=516.145 K ; temps pour 600 K = 2311.98 s (ode45 serre)
+  h= 60 s : RK4 516.1453 K, Euler explicite 511.5208 K, Euler implicite 520.6156 K (3.7 it Newton/pas) ; reference 516.1453 K
+  h= 20 s : RK4 516.1453 K, Euler explicite 514.6227 K, Euler implicite 517.6509 K (3.2 it Newton/pas) ; reference 516.1453 K
+  h=  5 s : RK4 516.1453 K, Euler explicite 515.7663 K, Euler implicite 516.5232 K (3.0 it Newton/pas) ; reference 516.1453 K
+Ex1 Euler y'=-5y, h=0.5 : facteur -1.50 ; h=0.4 : -1.00 ; h=0.1 : 0.50
+Ex2 Heun y'=-y h=0.1 : 0.905000, exact 0.904837, erreur 1.63e-04 ; RK4 : 0.90483750, erreur 8.20e-08
+Ex3 pas maximal RK4 pour lambda=-1000 : 0.00279 ; Euler explicite : 0.0020
+--- complements ch05 ---
+pendule theta0= 10 deg : periode exacte = 6.2952 (x 2pi/omega0 : 1.0019) ; ecart a la linearisation 2pi : +0.19 %
+pendule theta0= 60 deg : periode exacte = 6.7430 (x 2pi/omega0 : 1.0732) ; ecart a la linearisation 2pi : +7.32 %
+pendule theta0= 90 deg : periode exacte = 7.4163 (x 2pi/omega0 : 1.1803) ; ecart a la linearisation 2pi : +18.03 %
+pendule theta0=150 deg : periode exacte = 11.0723 (x 2pi/omega0 : 1.7622) ; ecart a la linearisation 2pi : +76.22 %
+pendule theta0=170 deg : periode exacte = 15.3270 (x 2pi/omega0 : 2.4394) ; ecart a la linearisation 2pi : +143.94 %
+pendule 90 deg RK4 h=0.01 : premier passage par zero a t=1.85407 ; quart de periode exact 1.85407
+energie apres 100 periodes (h=0.1, E0=0.5) : Euler explicite 7.082e+26 ; RK4 0.499956 ; Verlet 0.499927

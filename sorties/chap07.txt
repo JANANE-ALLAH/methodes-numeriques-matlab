@@ -1,0 +1,23 @@
+avant 2 pts  : [-1 1] /h
+avant 3 pts  : [-1.5 2 -0.5] /h
+centre 3 pts : [-0.5 -5.55112e-17 0.5] /h
+2e derivee 3 : [1 -2 1] /h^2
+2e derivee 5 : [-1 16 -30 16 -1] /(12h^2) -> 
+4e derivee 5 : [1 -4 6 -4 1] /h^4
+avant 2 pts   erreurs 8.53e-02 4.19e-02 2.08e-02 1.03e-02  ordres 1.02 1.01 1.01 
+avant 3 pts   erreurs 5.93e-03 1.43e-03 3.50e-04 8.67e-05  ordres 2.05 2.03 2.01 
+centre 3 pts  erreurs 2.75e-03 6.87e-04 1.72e-04 4.29e-05  ordres 2.00 2.00 2.00 
+centre 5 pts  erreurs 5.50e-06 3.44e-07 2.15e-08 1.34e-09  ordres 4.00 4.00 4.00 
+Poisson 1D erreurs 8.265e-03 2.059e-03 5.142e-04 1.285e-04 3.213e-05  ordres 2.005 2.001 2.000 2.000 
+  erreur attendue h^2 pi^2/12 : N=10 : 8.225e-03 (observe 8.265e-03)
+Neumann ordre 1 : erreurs 1.213e-01 6.117e-02 3.071e-02 1.539e-02 7.703e-03  ordres 0.99 0.99 1.00 1.00 
+Neumann noeud fictif : erreurs 2.059e-03 5.142e-04 1.285e-04 3.213e-05 8.032e-06  ordres 2.00 2.00 2.00 2.00 
+Poisson 2D (m=[7 15 31 63 127]) erreurs 4.476e-02 1.099e-02 2.735e-03 6.830e-04 1.707e-04  ordres 2.026 2.007 2.002 2.000 
+Poutre erreurs 1.660e-02 4.122e-03 1.029e-03 2.571e-04 6.426e-05  ordres 2.01 2.00 2.00 2.00 
+Poutre cond (A h^4) 2.100e+03 3.340e+04 5.336e+05 8.534e+06 1.365e+08  ; rapport cond 16.0 (16 attendu)
+charge uniforme N=20 : w(L/2)=0.01304688 ; exact 5/384=0.01302083 ; erreur relative 2.00e-03
+Ex1 poids 3 pts avant : [-1.5 2 -0.5] ; erreur pour f=x^3 en 0 : -2
+Ex2 -u''=1 u(0)=u(1)=0 N=4 : [0.09375 0.125 0.09375] ; exact x(1-x)/2 aux noeuds : [0.09375 0.125 0.09375]
+Ex3 erreur de consistance de [1 -2 1]/h^2 sur x^4 en x=1 (h=0.1) : 0.02000 (h^2 f''''/12 = 0.02000)
+--- complements ch07 ---
+grille non uniforme (-h,0,2h) : formule centree naive erreurs 9.10e-02 4.33e-02 2.11e-02 1.04e-02  ordres 1.07 1.04 1.02  ; poids de Taylor erreurs 5.64e-03 1.39e-03 3.46e-04 8.61e-05  ordres 2.02 2.01 2.00  ; poids pour h=0.1 : [-0.66667 0.5 0.16667]
